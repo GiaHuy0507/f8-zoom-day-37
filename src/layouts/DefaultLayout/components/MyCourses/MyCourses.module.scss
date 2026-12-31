@@ -1,0 +1,39 @@
+.heading {
+  margin: 0 0 8px;
+}
+
+.list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 10px 0;
+}
+
+.icon {
+  font-size: 32px;
+}
+
+.info {
+  flex: 1;
+
+  h4,
+  p {
+    margin: 0;
+  }
+
+  p {
+    color: #757575;
+    font-size: 13px;
+  }
+
+  progress {
+    width: 100%;
+    accent-color: #f05123;
+  }
+}

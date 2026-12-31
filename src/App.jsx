@@ -1,5 +1,12 @@
+import { HashRouter } from "react-router-dom";
+import AppRoutes from "./components/AppRoutes";
+
 function App() {
-  return null
+  return (
+    <HashRouter>
+      <AppRoutes />
+    </HashRouter>
+  );
 }
 
-export default App
+export default App;

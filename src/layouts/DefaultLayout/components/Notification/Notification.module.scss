@@ -1,0 +1,32 @@
+.badge {
+  position: absolute;
+  top: -6px;
+  right: -4px;
+  min-width: 18px;
+  padding: 0 5px;
+  border-radius: 9px;
+  background: #f05123;
+  color: #fff;
+  font-size: 12px;
+  line-height: 18px;
+}
+
+.list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+
+  li {
+    padding: 10px 0;
+    border-top: 1px solid #eee;
+  }
+
+  p {
+    margin: 0 0 4px;
+  }
+
+  time {
+    color: #757575;
+    font-size: 13px;
+  }
+}
